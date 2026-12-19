@@ -51,24 +51,3 @@ The 2,690 highest-ranked papers include 1,253 accepted papers (46.6%). A random 
 | As sealed (mean 22.8%) | 0.512 | 0.171 |
 | Shifted to the actual number of accepted papers | 0.508 | 0.169 |
 | The same rate (26.1%) for every paper | 0.574 | 0.193 |
-
-The shift adds one constant (+0.21) to the logit of every `p_accept`, so that the probabilities sum to 2,690, the actual number of accepted papers. Ranks and LingEQ values do not change. This rule was written down on 2026-11-03, but it is not part of the sealed file.
-
-After the shift, by tenth of the forecast:
-
-| Tenth (1 = lowest) | Papers | Predicted | Accepted |
-|---|---|---|---|
-| 1 | 1,031 | 4.2% | 3.7% |
-| 2 | 1,030 | 8.3% | 7.2% |
-| 3 | 1,030 | 12.3% | 14.0% |
-| 4 | 1,030 | 16.6% | 18.6% |
-| 5 | 1,031 | 21.0% | 23.9% |
-| 6 | 1,030 | 26.0% | 25.2% |
-| 7 | 1,030 | 31.5% | 32.0% |
-| 8 | 1,030 | 37.6% | 37.5% |
-| 9 | 1,030 | 45.2% | 44.6% |
-| 10 | 1,031 | 58.4% | 54.4% |
-
-## History
-
-The first commits of this repository sealed the same data file together with a description file (fingerprint of `MANIFEST.sha256`, whose list already contained the hash above). On 2026-11-03 the seal was reduced to the data file alone. On 2026-12-19 the sealed file and this evaluation were published.

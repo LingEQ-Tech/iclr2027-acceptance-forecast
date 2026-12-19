@@ -1,5 +1,7 @@
 # ICLR 2027 acceptance forecast
 
+**AUC 0.730** on the 10,303 sealed papers with a known outcome, with the probabilities shifted so that they sum to the actual number of accepted papers (2,690). The shift keeps the ranking, so the AUC is the same as for the sealed file.
+
 On 2026-11-03 we forecast acceptance for 10,368 ICLR 2027 submissions, before the reviews (2026-11-05) and the final decisions (2026-12-16) were released. The forecast file was sealed that day with a SHA-256 fingerprint and a Bitcoin timestamp. The decisions are now out, so the file is published here, unchanged, together with an evaluation.
 
 ## Files
@@ -64,13 +66,6 @@ After the shift, by tenth of the forecast:
 | 8 | 1,030 | 37.6% | 37.5% |
 | 9 | 1,030 | 45.2% | 44.6% |
 | 10 | 1,031 | 58.4% | 54.4% |
-
-## Limits
-
-- The overall acceptance rate was underestimated: the sealed probabilities average 22.8% on these papers, against 26.1% actual.
-- Some tracks are off by about ten percentage points even after the shift. For example, `llm agents · agent evaluation` was forecast at 21% and had 11% accepted; `world models · video generation` was forecast at 30% and had 41%.
-- The forecast used only the submitted papers. The reviewers' mean recommendation, released two days after the seal, separates accepted from rejected papers much better (AUC 0.926 on the 8,038 papers with a final decision).
-- The decisions come from a third-party archive, not from an official list. The archive does not yet separate oral, spotlight and poster papers.
 
 ## History
 

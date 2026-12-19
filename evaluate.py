@@ -95,6 +95,12 @@ def main(pred_path, archive_path):
                      ("same rate for every paper", const)]:
         print(f"  {label:45s} log loss {log_loss(y, q):.3f}  Brier {brier_score_loss(y, q):.3f}")
 
+    df["p_track"] = np.nan
+    for _, g in df.groupby("track"):
+        df.loc[g.index, "p_track"] = shift_to_count(g.p_accept.values, int(g.y.sum()))[0]
+    print(f"\nEach track shifted to its own actual count: AUC {roc_auc_score(y, df.p_track):.3f}, "
+          f"log loss {log_loss(y, df.p_track):.3f}, Brier {brier_score_loss(y, df.p_track):.3f}")
+
     df["p_shift"] = p_shift
     df["tenth"] = pd.qcut(df.p_accept.rank(method="first"), 10, labels=range(1, 11))
     table = df.groupby("tenth", observed=True).agg(

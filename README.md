@@ -2,6 +2,8 @@
 
 **AUC 0.730** on the 10,303 sealed papers with a known outcome, with the probabilities shifted so that they sum to the actual number of accepted papers (2,690). The shift keeps the ranking, so the AUC is the same as for the sealed file.
 
+**AUC 0.739** when each of the 31 tracks is shifted on its own, so that its probabilities sum to the actual number of accepted papers in that track. The order within each track stays the same; only the order across tracks changes. This version uses each track's accepted count, which was known only after the decisions.
+
 On 2026-11-03 we forecast acceptance for 10,368 ICLR 2027 submissions, before the reviews (2026-11-05) and the final decisions (2026-12-16) were released. The forecast file was sealed that day with a SHA-256 fingerprint and a Bitcoin timestamp. The decisions are now out, so the file is published here, unchanged, together with an evaluation.
 
 ## Files
